@@ -1,0 +1,1 @@
+ERP-Labor is a research project to create an ERP system for educational purposes.
